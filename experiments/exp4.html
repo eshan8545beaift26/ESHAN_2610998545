@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 4 | CSS Selectors &amp; Specificity</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/exp4.css">
+
+  <!-- INTERNAL stylesheet -->
+  <style>
+    blockquote { color: seagreen; }                                  /* element selector */
+    .note      { color: darkorange; font-weight: 700; }              /* class selector   */
+    #unique    { color: purple; font-style: italic; }                /* ID selector      */
+  </style>
+</head>
+<body>
+  <header class="exp-header">
+    <div class="container">
+      <span class="badge">Experiment 4 &middot; Labs 11&ndash;12 &middot; CO3</span>
+      <h1>CSS Selectors &amp; Specificity</h1>
+      <p>Aim: use element, class and ID selectors and see how inline, internal and external styles compete.</p>
+    </div>
+  </header>
+
+  <main class="container exp-main">
+    <section class="panel">
+      <h2>Which rule wins?</h2>
+      <blockquote>1. Element selector: external says grey, internal says green. Internal wins because it comes later.</blockquote>
+      <blockquote class="note">2. Class selector (.note) beats the element selector, so this is orange and bold.</blockquote>
+      <blockquote class="note" id="unique">3. ID selector (#unique) beats the class, so this is purple and italic.</blockquote>
+      <blockquote class="note" id="unique" style="color: crimson; text-decoration: underline;">4. Inline style beats everything, so this is red and underlined.</blockquote>
+    </section>
+
+    <section class="panel">
+      <h2>Specificity order</h2>
+      <table class="data-table">
+        <tr><th>Selector</th><th>Weight</th><th>Strength</th></tr>
+        <tr><td>Element (<code>blockquote</code>)</td><td>0-0-1</td><td>Lowest</td></tr>
+        <tr><td>Class (<code>.note</code>)</td><td>0-1-0</td><td>Higher</td></tr>
+        <tr><td>ID (<code>#unique</code>)</td><td>1-0-0</td><td>Higher still</td></tr>
+        <tr><td>Inline style</td><td>1-0-0-0</td><td>Highest</td></tr>
+      </table>
+      <p>When two rules have equal specificity, the one written last wins.</p>
+    </section>
+  </main>
+
+  <a class="home-btn" href="../index.html">&larr; Home</a>
+</body>
+</html>

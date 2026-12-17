@@ -1,0 +1,12 @@
+/* Experiment 1 : client-server diagram */
+.flow { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.node {
+  display: flex; flex-direction: column; align-items: center;
+  min-width: 160px; padding: 20px;
+  border: 2px solid var(--primary); border-radius: var(--radius);
+  background: #eef2ff; font-size: 2rem;
+}
+.node b { font-size: 1.1rem; }
+.node small { font-size: .85rem; color: var(--muted); }
+.arrows { display: flex; flex-direction: column; gap: 14px; color: var(--primary); font-weight: 600; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }

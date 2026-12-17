@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 2 | Blog Page</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/exp2.css">
+</head>
+<body>
+  <header class="blog-header">
+    <span class="badge">Experiment 2 &middot; Semantic HTML</span>
+    <h1>My Web Dev Diary</h1>
+    <nav>
+      <a href="#post">Latest Post</a>
+      <a href="#topics">Topics</a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN (external)</a>
+      <a href="../index.html">Lab Home (internal)</a>
+    </nav>
+  </header>
+
+  <main class="blog">
+    <article id="post">
+      <h2>My First Week Learning HTML</h2>
+      <p><em>Posted on 16 December 2026</em></p>
+      <figure>
+        <img src="../assets/images/blog.svg" alt="Mountain landscape with the text Learning the Web">
+        <figcaption>Every big website starts with a small HTML file.</figcaption>
+      </figure>
+      <p>This week I learned that HTML describes the <strong>structure</strong> of a page, and CSS describes how it looks. Here is how I practised:</p>
+
+      <h3>Steps I followed</h3>
+      <ol>
+        <li>Install a code editor.</li>
+        <li>Create an <code>index.html</code> file.</li>
+        <li>Add headings, paragraphs and links.</li>
+        <li>Open the file in the browser.</li>
+      </ol>
+    </article>
+
+    <section id="topics">
+      <h3>Topics I covered</h3>
+      <ul>
+        <li>Headings and paragraphs</li>
+        <li>Lists and images</li>
+        <li>Hyperlinks</li>
+        <li>Semantic tags</li>
+      </ul>
+      <p>Read more at <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools</a> or go <a href="#post">back to the top post</a>.</p>
+    </section>
+  </main>
+
+  <footer class="blog-footer">&copy; 2026 My Web Dev Diary &middot; <a href="../index.html" style="color:#a5b4fc">Back to Lab Home</a></footer>
+</body>
+</html>

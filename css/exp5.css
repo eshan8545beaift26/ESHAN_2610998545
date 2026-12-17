@@ -1,0 +1,25 @@
+/* Experiment 5 : box model, text formatting, units */
+.layers { background: #fdba74; padding: 20px; border-radius: 8px; text-align: center; }
+.layers div { padding: 18px; border-radius: 6px; }
+.layers .l-border  { background: #fde047; }
+.layers .l-padding { background: #86efac; }
+.layers .l-content { background: #7dd3fc; font-weight: 600; }
+
+.boxes { display: flex; flex-wrap: wrap; gap: 24px; }
+.box { width: 200px; padding: 20px; border: 5px solid var(--primary); background: #eef2ff; margin: 10px; }
+.content-box { box-sizing: content-box; }   /* total width = 250px */
+.border-box  { box-sizing: border-box; }    /* total width = 200px */
+
+.text-demo p { margin: 6px 0; }
+.upper  { text-transform: uppercase; letter-spacing: 3px; }
+.shadow { text-shadow: 2px 2px 4px rgba(79, 70, 229, .4); font-size: 1.6rem; font-weight: 700; }
+.strike { text-decoration: line-through wavy crimson; }
+
+.units div { background: var(--accent); color: #fff; padding: 6px 10px; margin: 6px 0; border-radius: 6px; }
+.w-px  { width: 200px; }
+.w-pct { width: 50%; }
+.w-em  { width: 15em; }
+.w-rem { width: 15rem; }
+.parent { font-size: 24px; background: #eef2ff; padding: 10px; border-radius: 8px; }
+.size-em  { font-size: 1.5em; }    /* 1.5 x 24px = 36px */
+.size-rem { font-size: 1.5rem; }   /* 1.5 x 16px = 24px */

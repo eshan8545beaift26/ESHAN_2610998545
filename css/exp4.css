@@ -1,0 +1,8 @@
+/* EXTERNAL stylesheet : linked before the internal <style> */
+blockquote {
+  margin: 0 0 14px;
+  padding: 14px 18px;
+  background: #f8fafc;
+  border-left: 5px solid var(--primary);
+  color: #6b7280;          /* external: grey */
+}

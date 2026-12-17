@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 | Client&ndash;Server &amp; HTTP</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/exp1.css">
+</head>
+<body>
+  <header class="exp-header">
+    <div class="container">
+      <span class="badge">Experiment 1 &middot; Labs 1&ndash;2 &middot; CO1</span>
+      <h1>Client&ndash;Server Architecture &amp; HTTP</h1>
+      <p>Aim: explain client&ndash;server architecture and observe HTTP requests and responses using browser developer tools.</p>
+    </div>
+  </header>
+
+  <main class="container exp-main">
+    <section class="panel">
+      <h2>Client&ndash;Server Architecture</h2>
+      <div class="flow">
+        <div class="node">&#128187;<b>Client</b><small>Web browser</small></div>
+        <div class="arrows"><span>HTTP Request &rarr;</span><span>&larr; HTTP Response</span></div>
+        <div class="node">&#128421;<b>Server</b><small>Web server + database</small></div>
+      </div>
+      <p>The browser (client) asks for a page. The server finds the files, then sends them back with a status code.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Observe HTTP in Developer Tools</h2>
+      <ol>
+        <li>Open any website and press <kbd>F12</kbd> (or <kbd>Ctrl+Shift+I</kbd>).</li>
+        <li>Open the <strong>Network</strong> tab and reload the page.</li>
+        <li>Click the first request (the HTML document).</li>
+        <li>In <strong>Headers</strong>, note the Request URL, method, status code and content type.</li>
+        <li>In <strong>Response</strong>, view the HTML sent by the server.</li>
+      </ol>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>HTTP Methods</h2>
+        <table class="data-table">
+          <tr><th>Method</th><th>Purpose</th></tr>
+          <tr><td>GET</td><td>Read data</td></tr>
+          <tr><td>POST</td><td>Send new data</td></tr>
+          <tr><td>PUT</td><td>Update data</td></tr>
+          <tr><td>DELETE</td><td>Remove data</td></tr>
+        </table>
+      </section>
+      <section class="panel">
+        <h2>Common Status Codes</h2>
+        <table class="data-table">
+          <tr><th>Code</th><th>Meaning</th></tr>
+          <tr><td>200</td><td>OK</td></tr>
+          <tr><td>301</td><td>Moved Permanently</td></tr>
+          <tr><td>404</td><td>Not Found</td></tr>
+          <tr><td>500</td><td>Internal Server Error</td></tr>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <a class="home-btn" href="../index.html">&larr; Home</a>
+</body>
+</html>
